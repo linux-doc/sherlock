@@ -4,8 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
-Coders Rank
 Codolio
 DeviantArt
 Discord.bio
@@ -19,6 +19,7 @@ ObservableHQ
 Odysee
 PCGamer
 Pornhub
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -32,6 +33,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,4 +43,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
